@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primitivum Estética Automotiva | Polimento e vitrificação em Resende-RJ</title>
+<meta name="description" content="Estética automotiva em Resende-RJ: lavagem detalhada, higienização interna, polimento técnico e vitrificação. Agende pelo WhatsApp.">
+<meta property="og:title" content="Primitivum Estética Automotiva">
+<meta property="og:description" content="Seu carro novo de novo. Agende pelo WhatsApp.">
+<meta name="theme-color" content="#08090a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Archivo:wdth,wght@100..125,500..900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--carbono:#08090a;--grafite:#101215;--aco:#181b20;--linha:rgba(201,206,214,.13);--prata:#aeb4be;--gelo:#f3f1ec;--ouro:#c8a45c;--ouro2:#eed9a4;--metal:linear-gradient(120deg,#9c7a35,#eed9a4 45%,#b38f45);--d:'Archivo',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--carbono);color:var(--gelo);font:400 16px/1.7 'Manrope',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0}
+:focus-visible{outline:2px solid var(--ouro2);outline-offset:3px}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+section{padding:clamp(72px,10vw,140px) 0;position:relative}
+h1,h2,h3{font-family:var(--d);line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(1.9rem,4.4vw,3.4rem);font-stretch:118%;font-weight:800;text-transform:uppercase;letter-spacing:-.01em;max-width:19ch}
+h3{font-size:1.15rem;font-weight:700;font-stretch:110%}
+.lead{color:var(--prata);max-width:60ch;margin-top:20px;font-size:1.06rem}
+.head{margin-bottom:56px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;font-weight:700;font-size:.84rem;letter-spacing:.04em;border-radius:3px;border:1px solid var(--linha);transition:transform .25s,background .25s,border-color .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn-ouro{background:var(--metal);color:#14100a;border:0}
+.btn-ouro:hover{box-shadow:0 12px 34px -10px rgba(200,164,92,.65)}
+.btn-linha:hover{border-color:var(--ouro);background:rgba(200,164,92,.08)}
+svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* topo */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header.solido,header.aberto{background:rgba(8,9,10,.92);backdrop-filter:blur(14px);border-color:var(--linha)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:80px;gap:20px}
+.marca{display:flex;align-items:center;gap:12px}
+.marca svg{width:40px;height:40px;flex:none}
+.marca b{display:block;font:400 2rem/.9 'Bebas Neue',Impact,sans-serif;letter-spacing:.05em}
+.marca small{display:block;color:var(--ouro2);font-size:.6rem;font-weight:500;letter-spacing:.19em;margin-top:4px}
+.menu{display:flex;gap:24px;list-style:none;font-size:.86rem;font-weight:600;color:var(--prata)}
+.menu a{padding:6px 0;border-bottom:1px solid transparent;transition:.2s}
+.menu a:hover,.menu a.ativo{color:var(--gelo);border-color:var(--ouro)}
+.nav .btn{padding:12px 18px}
+.burger{display:none;width:44px;height:44px;position:relative}
+.burger span{position:absolute;left:10px;right:10px;height:1.5px;background:var(--gelo);top:17px;transition:.3s}
+.burger span+span{top:26px}
+.aberto .burger span{top:22px;transform:rotate(45deg)}.aberto .burger span+span{transform:rotate(-45deg)}
+
+/* hero */
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:130px 0 0;overflow:hidden;--x:68%;--y:42%}
+.hero-fundo,.hero-luz{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-fundo,.hero-luz{object-position:50% 58%}
+@media(min-width:861px){.hero .hero-fundo,.hero .hero-luz{left:42%;width:58%;-webkit-mask-composite:source-in;mask-composite:intersect}.hero .hero-fundo{-webkit-mask-image:linear-gradient(90deg,transparent,#000 24%);mask-image:linear-gradient(90deg,transparent,#000 24%);filter:brightness(.62) saturate(.95)}.hero::after{background:linear-gradient(0deg,var(--carbono),transparent 40%)!important}}
+.hero-fundo{filter:brightness(.38) saturate(.85);animation:aprox 14s ease-out both}
+.hero-luz{filter:brightness(1.05) contrast(1.08);-webkit-mask-image:radial-gradient(circle 300px at var(--x) var(--y),#000,transparent 100%);mask-image:radial-gradient(circle 300px at var(--x) var(--y),#000,transparent 100%);animation:aprox 14s ease-out both}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,9,10,.88),rgba(8,9,10,.15) 70%),linear-gradient(0deg,var(--carbono),transparent 45%)}
+@keyframes aprox{from{transform:scale(1.12)}to{transform:scale(1)}}
+.hero .wrap{position:relative;z-index:2}
+.nota{display:inline-flex;align-items:center;gap:10px;font-size:.88rem;color:var(--prata);margin-bottom:26px}
+.estrelas{color:var(--ouro);letter-spacing:3px}
+h1{font-size:clamp(2.1rem,4.4vw,3.8rem);font-stretch:122%;font-weight:900;text-transform:uppercase;max-width:17ch;letter-spacing:-.015em}
+.hero p.sub{max-width:56ch;margin:26px 0 36px;color:#d5d7db;font-size:1.08rem}
+.acoes{display:flex;flex-wrap:wrap;gap:14px}
+.selos{display:grid;grid-template-columns:repeat(3,1fr);margin-top:72px;border-top:1px solid var(--linha)}
+.selos div{display:flex;gap:14px;align-items:center;padding:24px 0;font-weight:600;font-size:.94rem}
+.selos svg{color:var(--ouro)}
+
+/* sobre */
+.sobre{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(36px,6vw,90px);align-items:center}
+.colagem{display:grid;grid-template-columns:1fr 1fr;gap:12px;grid-auto-rows:230px}
+.foto{position:relative;overflow:hidden;background:linear-gradient(135deg,#1d2127,#0c0d10);border-radius:4px}
+.foto img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.colagem .foto:first-child{grid-row:span 2}
+.slogan{display:flex;align-items:flex-end;padding:22px;border:1px solid var(--linha);border-radius:4px;font:800 1.4rem/1.2 var(--d);font-stretch:118%;color:var(--ouro2);background:var(--grafite);grid-column:span 2;height:auto}
+.colagem .slogan{grid-row:auto;min-height:0;height:110px}
+.valores{list-style:none;margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+.valores li{display:flex;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--linha);font-size:.93rem}
+.valores svg{color:var(--ouro);width:18px}
+
+/* filtros */
+.filtros{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:36px}
+.filtros button{padding:10px 18px;border:1px solid var(--linha);border-radius:40px;font-size:.85rem;font-weight:600;color:var(--prata);transition:.2s}
+.filtros button:hover{border-color:var(--ouro);color:var(--gelo)}
+.filtros button[aria-pressed=true]{background:var(--gelo);border-color:var(--gelo);color:#0c0d10}
+
+/* serviços */
+#servicos{background:var(--grafite);border-block:1px solid var(--linha)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;background:var(--carbono);border:1px solid var(--linha);border-radius:6px;overflow:hidden;transition:border-color .3s,transform .3s}
+.card:hover{border-color:rgba(200,164,92,.55);transform:translateY(-4px)}
+.card:hover img{transform:scale(1.06)}
+.card .foto{aspect-ratio:16/10;border-radius:0}
+.card-corpo{padding:24px;display:flex;flex-direction:column;flex:1;gap:12px}
+.card p{color:var(--prata);font-size:.92rem}
+.card ul{list-style:none;font-size:.86rem;margin-bottom:6px}
+.card li{display:flex;gap:10px;align-items:baseline}
+.card li::before{content:"";width:5px;height:5px;background:var(--ouro);transform:rotate(45deg);flex:none}
+.preco{margin-top:auto;font-size:.82rem;color:var(--ouro2);padding-top:14px;border-top:1px solid var(--linha)}
+.card .btn{width:100%}
+
+/* diferenciais */
+.dif{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--linha);border-left:1px solid var(--linha)}
+.dif article{padding:38px 30px;border-right:1px solid var(--linha);border-bottom:1px solid var(--linha);transition:background .4s}
+.dif article:hover{background:linear-gradient(160deg,rgba(200,164,92,.1),transparent 70%)}
+.dif svg{width:38px;height:38px;color:var(--ouro);margin-bottom:24px;stroke-width:1.2}
+.dif p{color:var(--prata);font-size:.92rem;margin-top:10px}
+
+/* comparador */
+.comp{position:relative;max-width:900px;margin-inline:auto;aspect-ratio:5/4;overflow:hidden;border-radius:6px;border:1px solid var(--linha);background:#15171b;--p:50%;user-select:none}
+.comp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.comp .antes{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.comp .antes img.sim{filter:grayscale(.65) brightness(.72) contrast(.75) sepia(.35) blur(.7px)}
+.comp .antes .sim-veu{position:absolute;inset:0;background:radial-gradient(circle at 20% 30%,rgba(190,170,130,.3),transparent 35%),radial-gradient(circle at 70% 70%,rgba(160,140,110,.34),transparent 40%),radial-gradient(circle at 45% 55%,rgba(210,200,180,.16),transparent 50%)}
+.comp .barra{position:absolute;top:0;bottom:0;left:var(--p);width:2px;background:var(--ouro2);transform:translateX(-1px);pointer-events:none}
+.comp .barra::after{content:"‹ ›";position:absolute;top:50%;left:50%;translate:-50% -50%;width:48px;height:48px;border-radius:50%;background:var(--metal);color:#14100a;display:grid;place-items:center;font-weight:800;white-space:nowrap}
+.comp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.comp:focus-within{outline:2px solid var(--ouro2)}
+.tag{position:absolute;top:14px;padding:5px 13px;background:rgba(8,9,10,.75);border-radius:3px;font-size:.8rem;font-weight:700;pointer-events:none}
+.comp-pe{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center;margin:16px 0 72px}
+.comp-pe .filtros{margin:0}
+.aviso{font-size:.8rem;color:var(--prata)}
+
+/* trabalhos recentes */
+.sub-t{font-size:clamp(1.4rem,3vw,2rem);margin-bottom:24px}
+.casos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:72px}
+.casos .foto{aspect-ratio:4/5}
+@media(max-width:1000px){.casos{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.casos{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:82%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}.casos>*{scroll-snap-align:start}}
+
+/* galeria */
+.grade{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;grid-auto-flow:dense;gap:10px}
+.grade button[hidden],.card[hidden]{display:none}
+.grade button{position:relative;overflow:hidden;border-radius:4px;background:linear-gradient(135deg,#1d2127,#0c0d10);text-align:left}
+.grade .g{grid-column:span 2;grid-row:span 2}
+.grade img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.grade span{position:absolute;inset:auto 0 0;padding:34px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:.83rem;font-weight:600}
+.grade button:hover img{transform:scale(1.07)}
+dialog{margin:auto;background:transparent;border:0;color:var(--gelo);max-width:min(1100px,94vw);overflow:visible}
+dialog::backdrop{background:rgba(4,5,6,.94)}
+dialog img{max-height:76vh;margin:auto;border-radius:4px}
+dialog .leg{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;font-size:.9rem}
+dialog .leg button{width:46px;height:46px;border:1px solid var(--linha);border-radius:50%;font-size:1.3rem}
+.fechar{position:absolute;right:0;top:-52px;font-size:2rem;width:44px;height:44px}
+
+/* instagram e avaliações */
+.insta{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:56px;padding:32px;border:1px solid var(--linha);border-radius:6px}
+.videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:16px}
+.videos iframe{width:100%;height:520px;border:0;border-radius:6px;background:#fff}
+#avaliacoes{background:var(--grafite);border-block:1px solid var(--linha)}
+.aval{display:grid;grid-template-columns:auto 1fr;gap:clamp(32px,8vw,120px);align-items:center}
+.notao{font:900 clamp(6rem,18vw,13rem)/.9 var(--d);font-stretch:125%;background:var(--metal);-webkit-background-clip:text;background-clip:text;color:transparent}
+.depo{columns:3 280px;column-gap:18px;margin-top:48px}
+.depo blockquote{break-inside:avoid;margin-bottom:18px;border:1px solid var(--linha);border-radius:6px;padding:26px;background:var(--carbono)}
+.depo .estrelas{margin-bottom:10px;font-size:.9rem}
+.depo footer{margin-top:14px;color:var(--ouro2);font-size:.86rem;font-weight:700}
+
+/* agendamento */
+.agenda{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(36px,6vw,80px);align-items:start}
+form{background:linear-gradient(165deg,var(--aco),var(--grafite));border:1px solid var(--linha);border-radius:8px;padding:clamp(22px,4vw,44px);display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.campo{display:flex;flex-direction:column;gap:7px;min-width:0}
+.campo.cheio,form .cheio{grid-column:1/-1}
+label{font-size:.85rem;font-weight:700}label i{font-style:normal;font-weight:500;color:var(--prata)}
+input,select,textarea{width:100%;background:rgba(8,9,10,.7);border:1px solid var(--linha);border-radius:4px;padding:13px 14px;min-height:50px;color-scheme:dark}
+input:focus,select:focus,textarea:focus{border-color:var(--ouro)}
+textarea{resize:vertical;min-height:100px}
+.campo.erro input,.campo.erro select{border-color:#ff7b6b}
+.msg{color:#ff9a8d;font-size:.8rem;min-height:0}
+form .btn{padding:21px;font-size:.92rem}
+#retorno{font-size:.9rem;color:var(--ouro2);text-align:center}
+.passos{list-style:none;margin-top:36px;counter-reset:p}
+.passos li{counter-increment:p;display:flex;gap:18px;padding:18px 0;border-top:1px solid var(--linha)}
+.passos li::before{content:counter(p);font:800 1.3rem var(--d);color:var(--ouro);min-width:20px}
+
+/* contato */
+.contato{display:grid;grid-template-columns:1fr 1.3fr;gap:40px}
+.info{list-style:none;margin-top:32px}
+.info li{display:flex;gap:16px;padding:20px 0;border-bottom:1px solid var(--linha)}
+.info svg{color:var(--ouro);margin-top:3px}
+.info a:hover{color:var(--ouro2)}
+.status{display:inline-block;font-size:.8rem;font-weight:700;padding:2px 10px;border-radius:30px;border:1px solid currentColor;margin-top:8px}
+.mapa{min-height:420px;border:1px solid var(--linha);border-radius:6px;overflow:hidden}
+.mapa iframe{width:100%;height:100%;min-height:420px;border:0;filter:invert(.9) hue-rotate(180deg) saturate(.5)}
+.rodape{border-top:1px solid var(--linha);padding:48px 0 110px;color:var(--prata);font-size:.85rem}
+.rodape .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;align-items:center}
+.zap{position:fixed;right:18px;bottom:18px;z-index:40;width:58px;height:58px;border-radius:50%;background:#1faf54;color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.zap svg{width:30px;height:30px}
+
+.js .surge{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}
+.js .surge.visto{opacity:1;transform:none}
+
+@media(max-width:1100px){
+ .burger{display:block}.nav>.btn{margin-left:auto}
+ .menu{position:fixed;inset:80px 0 auto;height:calc(100dvh - 80px);flex-direction:column;gap:0;background:var(--carbono);padding:20px 28px;font:700 1.35rem var(--d);overflow:auto;visibility:hidden;opacity:0;transform:translateY(-8px);transition:.3s}
+ .menu a{display:block;padding:15px 0;border-bottom:1px solid var(--linha)!important}
+ .aberto .menu{visibility:visible;opacity:1;transform:none}
+ header.aberto{backdrop-filter:none}
+}
+@media(max-width:860px){
+ .sobre,.agenda,.contato,.aval{grid-template-columns:1fr}
+ .dif{grid-template-columns:1fr 1fr}
+ .grade{grid-template-columns:1fr 1fr;grid-auto-rows:170px}
+}
+@media(max-width:620px){
+ .nav>.btn{display:none}.burger{margin-left:auto}
+ .selos{grid-template-columns:1fr;margin-top:48px}.selos div{padding:14px 0;border-bottom:1px solid var(--linha)}
+ .acoes .btn{width:100%}
+ form,.valores,.dif{grid-template-columns:1fr}
+ .cards{grid-template-columns:1fr}
+ .colagem{grid-auto-rows:170px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .surge{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header id="topo">
+ <nav class="wrap nav" aria-label="Principal">
+  <a href="#inicio" class="marca" data-marca></a>
+  <ul class="menu" id="menu">
+   <li><a href="#inicio">Início</a></li><li><a href="#sobre">Sobre nós</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#diferenciais">Diferenciais</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#avaliacoes">Avaliações</a></li><li><a href="#contato">Contato</a></li>
+   <li><a href="#agendar">Agendar agora</a></li>
+  </ul>
+  <a href="#agendar" class="btn btn-ouro">AGENDAR AGORA</a>
+  <button class="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+ </nav>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+ <img class="hero-fundo" data-foto="byd34" alt="BYD Seal verde com a placa da Primitivum" fetchpriority="high">
+ <img class="hero-luz" data-foto="byd34" alt="" aria-hidden="true">
+ <div class="wrap">
+  <a class="nota" data-google target="_blank" rel="noopener"><span class="estrelas" aria-hidden="true">★★★★★</span><span><span data-nota></span> no Google, <span data-total></span> avaliações</span></a>
+  <h1>Seu carro merece mais que uma limpeza. Merece excelência.</h1>
+  <p class="sub">Elevamos o cuidado automotivo a outro nível. Tecnologia, precisão e atenção aos mínimos detalhes para entregar resultados extraordinários.</p>
+  <div class="acoes">
+   <a class="btn btn-ouro" data-zap="Olá! Gostaria de agendar um horário na Primitivum Estética Automotiva." target="_blank" rel="noopener">AGENDAR MEU HORÁRIO</a>
+   <a class="btn btn-linha" href="#servicos">CONHECER SERVIÇOS</a>
+  </div>
+  <div class="selos">
+   <div><svg class="i"><use href="#i-pessoa"/></svg>Atendimento especializado</div>
+   <div><svg class="i"><use href="#i-frasco"/></svg>Produtos profissionais</div>
+   <div><svg class="i"><use href="#i-lupa"/></svg>Cuidado em cada detalhe</div>
+  </div>
+ </div>
+</section>
+
+<section id="sobre">
+ <div class="wrap sobre">
+  <div class="colagem surge">
+   <div class="foto"><img data-foto="fachada" alt="Carro na frente da fachada da Primitivum"></div>
+   <div class="foto"><img data-foto="bydLateral" alt="Lateral de um BYD Seal após polimento e vitrificação"></div>
+   <div class="foto"><img data-foto="bydInterior" alt="Interior de um BYD Seal atendido pela Primitivum"></div>
+   <p class="slogan">Seu carro novo de novo.</p>
+  </div>
+  <div class="surge">
+   <h2>Mais que estética. Uma experiência de cuidado.</h2>
+   <p class="lead" id="texto-sobre"></p>
+   <ul class="valores">
+    <li><svg class="i"><use href="#i-check"/></svg>Paixão por carros</li>
+    <li><svg class="i"><use href="#i-check"/></svg>Compromisso com a qualidade</li>
+    <li><svg class="i"><use href="#i-check"/></svg>Atenção aos mínimos detalhes</li>
+    <li><svg class="i"><use href="#i-check"/></svg>Produtos profissionais</li>
+    <li><svg class="i"><use href="#i-check"/></svg>Técnica certa para cada veículo</li>
+    <li><svg class="i"><use href="#i-check"/></svg>Confiança e satisfação</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section id="servicos">
+ <div class="wrap">
+  <div class="head surge"><h2>Serviços para cada superfície do seu carro</h2><p class="lead">Cada veículo chega em um estado diferente. Escolha o serviço e peça o orçamento pelo WhatsApp.</p></div>
+  <div class="filtros" id="f-serv" role="group" aria-label="Filtrar serviços"></div>
+  <div class="cards" id="cards"></div>
+  <p class="aviso" style="margin-top:18px">Fotos de carros atendidos pela Primitivum. Nem todas mostram o serviço descrito no cartão.</p>
+ </div>
+</section>
+
+<section id="diferenciais">
+ <div class="wrap">
+  <div class="head surge"><h2>Por que escolher a Primitivum</h2></div>
+  <div class="dif surge">
+   <article><svg class="i"><use href="#i-frasco"/></svg><h3>Produtos de alta qualidade</h3><p>Linhas profissionais, com destaque para a proteção cerâmica Gyeon.</p></article>
+   <article><svg class="i"><use href="#i-pessoa"/></svg><h3>Atendimento personalizado</h3><p>Você conta o que o carro precisa e recebe a indicação adequada.</p></article>
+   <article><svg class="i"><use href="#i-selo"/></svg><h3>Profissionais especializados</h3><p>Detailer certificado Gyeon à frente do trabalho.</p></article>
+   <article><svg class="i"><use href="#i-politriz"/></svg><h3>Técnicas de detalhamento</h3><p>Descontaminação, correção e proteção, na ordem certa.</p></article>
+   <article><svg class="i"><use href="#i-escudo"/></svg><h3>Cuidado com cada superfície</h3><p>Pintura, couro, plástico, vidro e motor pedem processos diferentes.</p></article>
+   <article><svg class="i"><use href="#i-check"/></svg><h3>Compromisso com a satisfação</h3><p>O foco é você sair satisfeito com cada detalhe.</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="galeria">
+ <div class="wrap">
+  <div class="head surge"><h2>Antes e depois</h2><p class="lead">Arraste a barra: os riscos circulares em volta das lâmpadas somem depois da correção da pintura.</p></div>
+  <div class="comp" id="comp">
+   <img class="depois" alt="Depois">
+   <div class="antes"><img alt="Antes"><div class="sim-veu"></div></div>
+   <span class="tag" style="left:14px">Antes</span><span class="tag" style="right:14px">Depois</span>
+   <div class="barra"></div>
+   <input type="range" min="0" max="100" value="50" aria-label="Posição do comparador antes e depois">
+  </div>
+  <p class="aviso" style="text-align:center;max-width:620px;margin:16px auto">Nossa recomendação: polimento técnico em união com a vitrificação ou até o PPF.</p>
+  <div class="comp-pe"><div class="filtros" id="f-comp" role="group" aria-label="Escolher comparação"></div><p class="aviso" id="aviso-sim"></p></div>
+
+  <h3 class="sub-t">Trabalhos recentes</h3>
+  <div class="casos">
+   <article class="card"><div class="foto"><img data-foto="byd34" loading="lazy" alt="BYD Seal atendido pela Primitivum"></div>
+   <div class="card-corpo"><h3>BYD Seal</h3><p>Polimento técnico e vitrificação Gyeon para realçar o brilho e ajudar a preservar a pintura.</p><a class="btn btn-linha" style="margin-top:auto" data-zap="Olá! Vi o BYD Seal no site e quero um orçamento de polimento técnico + vitrificação." target="_blank" rel="noopener">QUERO ESSE RESULTADO</a></div></article>
+   <article class="card"><div class="foto"><img data-foto="accord34" loading="lazy" alt="Honda Accord atendido pela Primitivum"></div>
+   <div class="card-corpo"><h3>Honda Accord</h3><p>Full detail com vitrificação interna e externa em uma pintura que chegou com riscos e manchas profundas.</p><a class="btn btn-linha" style="margin-top:auto" data-zap="Olá! Vi o Honda Accord no site e quero um orçamento de full detail com vitrificação interna e externa." target="_blank" rel="noopener">QUERO ESSE RESULTADO</a></div></article>
+   <article class="card"><div class="foto"><img data-foto="haval34" loading="lazy" alt="Haval H6 atendido pela Primitivum"></div>
+   <div class="card-corpo"><h3>Haval H6</h3><p>Vitrificação com proteção química, proteção UV e forte repelência à água.</p><a class="btn btn-linha" style="margin-top:auto" data-zap="Olá! Vi o Haval H6 no site e quero um orçamento de vitrificação." target="_blank" rel="noopener">QUERO ESSE RESULTADO</a></div></article>
+   <article class="card"><div class="foto"><img data-foto="moto34" loading="lazy" alt="Honda ADV atendido pela Primitivum"></div>
+   <div class="card-corpo"><h3>Honda ADV</h3><p>Pacote completo de vitrificação: proteção química, proteção UV e repelência para a moto.</p><a class="btn btn-linha" style="margin-top:auto" data-zap="Olá! Vi o Honda ADV no site e quero um orçamento de vitrificação para moto." target="_blank" rel="noopener">QUERO ESSE RESULTADO</a></div></article>
+   <article class="card"><div class="foto"><img data-foto="range34" loading="lazy" alt="Range Rover Sport atendido pela Primitivum"></div>
+   <div class="card-corpo"><h3>Range Rover Sport</h3><p>Polimento, higienização e cristalização dos vidros, com cara de carro novo.</p><a class="btn btn-linha" style="margin-top:auto" data-zap="Olá! Vi o Range Rover Sport no site e quero um orçamento de polimento, higienização e cristalização dos vidros." target="_blank" rel="noopener">QUERO ESSE RESULTADO</a></div></article>
+   <article class="card"><div class="foto"><img data-foto="compass34" loading="lazy" alt="Jeep Compass atendido pela Primitivum"></div>
+   <div class="card-corpo"><h3>Jeep Compass</h3><p>Zero km com polimento, vitrificação interna e externa e cristalização dos vidros.</p><a class="btn btn-linha" style="margin-top:auto" data-zap="Olá! Vi o Jeep Compass no site e quero um orçamento de polimento e vitrificação interna e externa." target="_blank" rel="noopener">QUERO ESSE RESULTADO</a></div></article>
+   <article class="card"><div class="foto"><img data-foto="fastback34" style="object-position:25% 50%" loading="lazy" alt="Fiat Fastback atendido pela Primitivum"></div>
+   <div class="card-corpo"><h3>Fiat Fastback</h3><p>Um 0 km com hologramas e riscos: descontaminação, polimento, selante e detalhamento interno e externo.</p><a class="btn btn-linha" style="margin-top:auto" data-zap="Olá! Vi o Fiat Fastback no site e quero um orçamento de polimento, selante e detalhamento interno." target="_blank" rel="noopener">QUERO ESSE RESULTADO</a></div></article>
+   <article class="card"><div class="foto"><img data-foto="p208" loading="lazy" alt="Peugeot 208 atendido pela Primitivum"></div>
+   <div class="card-corpo"><h3>Peugeot 208</h3><p>Detalhamento para restaurar o aspecto original, finalizado com proteção UV.</p><a class="btn btn-linha" style="margin-top:auto" data-zap="Olá! Vi o Peugeot 208 no site e quero um orçamento de detalhamento com proteção UV." target="_blank" rel="noopener">QUERO ESSE RESULTADO</a></div></article>
+   <article class="card"><div class="foto"><img data-foto="yuan34" style="object-position:35% 50%" loading="lazy" alt="BYD Yuan Plus atendido pela Primitivum"></div>
+   <div class="card-corpo"><h3>BYD Yuan Plus</h3><p>Descontaminação de pintura vitrificada e interior finalizado ao vapor.</p><a class="btn btn-linha" style="margin-top:auto" data-zap="Olá! Vi o BYD Yuan Plus no site e quero um orçamento de manutenção de vitrificação." target="_blank" rel="noopener">QUERO ESSE RESULTADO</a></div></article>
+   <article class="card"><div class="foto"><img data-foto="hrv34" loading="lazy" alt="Honda HR-V atendido pela Primitivum"></div>
+   <div class="card-corpo"><h3>Honda HR-V</h3><p>Descontaminação completa, polimento, proteção e detalhamento interno.</p><a class="btn btn-linha" style="margin-top:auto" data-zap="Olá! Vi o Honda HR-V no site e quero um orçamento de descontaminação, polimento e proteção." target="_blank" rel="noopener">QUERO ESSE RESULTADO</a></div></article>
+   <article class="card"><div class="foto"><img data-foto="tracker34" loading="lazy" alt="Chevrolet Tracker atendido pela Primitivum"></div>
+   <div class="card-corpo"><h3>Chevrolet Tracker</h3><p>Polimento para um brilho intenso, profundo e com efeito molhado.</p><a class="btn btn-linha" style="margin-top:auto" data-zap="Olá! Vi o Chevrolet Tracker no site e quero um orçamento de polimento automotivo." target="_blank" rel="noopener">QUERO ESSE RESULTADO</a></div></article>
+   <article class="card"><div class="foto"><img data-foto="bmwDepoisFoto" loading="lazy" alt="BMW atendido pela Primitivum"></div>
+   <div class="card-corpo"><h3>BMW</h3><p>Correção de verniz no capô para remover riscos e devolver o brilho.</p><a class="btn btn-linha" style="margin-top:auto" data-zap="Olá! Vi o BMW no site e quero um orçamento de correção de verniz (polimento técnico)." target="_blank" rel="noopener">QUERO ESSE RESULTADO</a></div></article>
+  </div>
+  <div class="filtros" id="f-gal" role="group" aria-label="Filtrar galeria"></div>
+  <div class="grade" id="grade"></div>
+  <p class="aviso" style="margin-top:14px">Fotos de trabalhos da Primitivum.</p>
+
+  <div class="insta">
+   <div><h3>Veja os carros que passaram por aqui</h3><p class="aviso">@primitivumesteticaautomotiva</p></div>
+   <a class="btn btn-linha" data-insta target="_blank" rel="noopener"><svg class="i"><use href="#i-insta"/></svg>VER FOTOS E VÍDEOS</a>
+  </div>
+  <div class="videos" id="videos"></div>
+ </div>
+</section>
+
+<section id="avaliacoes">
+ <div class="wrap">
+  <div class="aval surge">
+   <p class="notao" data-nota></p>
+   <div>
+    <p class="estrelas" style="font-size:1.8rem" role="img" aria-label="5 de 5 estrelas">★★★★★</p>
+    <h2>Quem confia o carro, recomenda</h2>
+    <p class="lead">Nota <span data-nota></span> no Google, com <span data-total></span> avaliações de clientes.</p>
+    <div class="acoes" style="margin-top:28px"><a class="btn btn-ouro" data-google target="_blank" rel="noopener">LER AVALIAÇÕES NO GOOGLE</a></div>
+   </div>
+  </div>
+  <div class="depo" id="depo"></div>
+ </div>
+</section>
+
+<section id="agendar">
+ <div class="wrap agenda">
+  <div>
+   <h2>Seu próximo cuidado começa aqui.</h2>
+   <p class="lead">Preencha os dados e a mensagem sai pronta no WhatsApp. O horário vale após a confirmação da equipe.</p>
+   <ol class="passos"><li>Preencha o formulário</li><li>Envie a mensagem no WhatsApp</li><li>Receba a confirmação e o orçamento</li></ol>
+  </div>
+  <form id="form" novalidate>
+   <div class="campo cheio"><label for="nome">Nome completo</label><input id="nome" autocomplete="name" required><span class="msg"></span></div>
+   <div class="campo"><label for="veiculo">Modelo do veículo</label><input id="veiculo" placeholder="Ex.: Toyota Corolla" required><span class="msg"></span></div>
+   <div class="campo"><label for="ano">Ano <i>(opcional)</i></label><input id="ano" inputmode="numeric" maxlength="4" placeholder="Ex.: 2022"><span class="msg"></span></div>
+   <div class="campo cheio"><label for="servico">Serviço desejado</label><select id="servico" required><option value="">Escolha um serviço</option></select><span class="msg"></span></div>
+   <div class="campo"><label for="data">Data de preferência</label><input id="data" type="date" required><span class="msg"></span></div>
+   <div class="campo"><label for="hora">Horário de preferência</label><select id="hora" required><option value="">Escolha a data primeiro</option></select><span class="msg"></span></div>
+   <div class="campo cheio"><label for="obs">Observações <i>(opcional)</i></label><textarea id="obs" placeholder="Riscos, manchas, pelos de animal..."></textarea></div>
+   <button class="btn btn-ouro cheio" type="submit">CONFIRMAR AGENDAMENTO PELO WHATSAPP</button>
+   <p class="cheio" id="retorno" role="status"></p>
+  </form>
+ </div>
+</section>
+
+<section id="contato">
+ <div class="wrap contato">
+  <div>
+   <h2>Venha até a Primitivum</h2>
+   <ul class="info">
+    <li><svg class="i"><use href="#i-pino"/></svg><div>R. Abel Vicente, 84, Jardim Brasília II<br>Resende - RJ, 27515-060<br><a id="rota" target="_blank" rel="noopener" style="color:var(--ouro2);font-weight:700">Traçar rota</a></div></li>
+    <li><svg class="i"><use href="#i-relogio"/></svg><div>Segunda a sexta, 9h às 17h<br>Sábado, 9h às 13h<br>Domingo, fechado<br><span class="status" id="status"></span></div></li>
+    <li><svg class="i"><use href="#i-fone"/></svg><a data-zap="Olá! Vim pelo site e gostaria de mais informações." target="_blank" rel="noopener">WhatsApp (24) 99239-6776</a></li>
+    <li><svg class="i"><use href="#i-insta"/></svg><a data-insta target="_blank" rel="noopener">@primitivumesteticaautomotiva</a></li>
+   </ul>
+  </div>
+  <div class="mapa"><iframe id="mapa" title="Mapa da Primitivum Estética Automotiva" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+ </div>
+</section>
+</main>
+
+<footer class="rodape"><div class="wrap"><a href="#inicio" class="marca" data-marca></a><p>Estética automotiva em Resende - RJ</p><p>© <span id="anoatual"></span> Primitivum Estética Automotiva</p></div></footer>
+
+<a class="zap" data-zap="Olá! Vim pelo site da Primitivum." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp"><svg class="i"><use href="#i-fone"/></svg></a>
+
+<dialog id="luz" aria-label="Imagem ampliada">
+ <button class="fechar" aria-label="Fechar">×</button>
+ <img alt="">
+ <div class="leg"><button data-passo="-1" aria-label="Anterior">‹</button><span></span><button data-passo="1" aria-label="Próxima">›</button></div>
+</dialog>
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+ <symbol id="i-pessoa" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4.500-7 8-7s7 2 8 7"/></symbol>
+ <symbol id="i-frasco" viewBox="0 0 24 24"><path d="M9 9h6l2 3v9H7v-9zM10 9V5h4v4M10 5H7V3h7M5 7h0M4 4h0"/></symbol>
+ <symbol id="i-lupa" viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500L21 21M8 10.500l2 2 3.500-4"/></symbol>
+ <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.500l3 3 5-6"/></symbol>
+ <symbol id="i-selo" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.500 14L7 22l5-3 5 3-1.500-8"/></symbol>
+ <symbol id="i-politriz" viewBox="0 0 24 24"><path d="M3 9c0-3 3-5 8-5h6l4 3v3H9l-2 4H4zM12 10v4h8v-4M11 14h10v3H11z"/></symbol>
+ <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/></symbol>
+ <symbol id="i-pino" viewBox="0 0 24 24"><path d="M12 21s7-6 7-12a7 7 0 10-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.500"/></symbol>
+ <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+ <symbol id="i-fone" viewBox="0 0 24 24"><path d="M3 21l1.700-5A8.500 8.500 0 1 1 8 19.300zM9 8c0 4 3 7 7 7l1-2-2.500-1-1 1c-1.500-.5-2.500-1.500-3-3l1-1-1-2.500z"/></symbol>
+ <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h0"/></symbol>
+</svg>
+
+<script>
+/* Fotos reais (recortadas das avaliações no Google) */
+const FOTOS_REAIS = {"motoFrente": "img/motoFrente.jpg", "moto34": "img/moto34.jpg", "motoTras": "img/motoTras.jpg", "motoTras34": "img/motoTras34.jpg", "haval34": "img/haval34.jpg", "havalFrente": "img/havalFrente.jpg", "havalInterior": "img/havalInterior.jpg", "accord34": "img/accord34.jpg", "accordFrente": "img/accordFrente.jpg", "accordLado": "img/accordLado.jpg", "accordInterior": "img/accordInterior.jpg", "accordCeu": "img/accordCeu.jpg", "antesReal": "img/antesReal.jpg", "depoisReal": "img/depoisReal.jpg", "byd34": "img/byd34.jpg", "bydFrente": "img/bydFrente.jpg", "bydInterior": "img/bydInterior.jpg", "bydTraseira": "img/bydTraseira.jpg", "bydLateral": "img/bydLateral.jpg", "fachada": "img/fachada.jpg", "fiatTras": "img/fiatTras.jpg", "vwPreto": "img/vwPreto.jpg", "fastback34": "img/fastback34.jpg", "fastbackFrente": "img/fastbackFrente.jpg", "fastbackLado": "img/fastbackLado.jpg", "fastbackInterior": "img/fastbackInterior.jpg", "p208": "img/p208.jpg", "yuanCambio": "img/yuanCambio.jpg", "yuan34": "img/yuan34.jpg", "p208Interior": "img/p208Interior.jpg", "p208Lado": "img/p208Lado.jpg", "p208Frente": "img/p208Frente.jpg", "compass34": "img/compass34.jpg", "compassFrente": "img/compassFrente.jpg", "compassLado": "img/compassLado.jpg", "compassLuz": "img/compassLuz.jpg", "range34": "img/range34.jpg", "rangeFrente": "img/rangeFrente.jpg", "rangeLado": "img/rangeLado.jpg", "hrvFrente": "img/hrvFrente.jpg", "hrv34": "img/hrv34.jpg", "trackerFrente": "img/trackerFrente.jpg", "tracker34": "img/tracker34.jpg", "trackerLado": "img/trackerLado.jpg", "trackerReflexo": "img/trackerReflexo.jpg", "trackerCeu": "img/trackerCeu.jpg", "fastbackZero": "img/fastbackZero.jpg", "colunaDepoisFoto": "img/colunaDepoisFoto.jpg", "bmwDepoisFoto": "img/bmwDepoisFoto.jpg", "colunaAntes": "img/colunaAntes.jpg", "colunaDepois": "img/colunaDepois.jpg", "bmwAntes": "img/bmwAntes.jpg", "bmwDepois": "img/bmwDepois.jpg", "lanternaAntes": "img/lanternaAntes.jpg", "lanternaDepois": "img/lanternaDepois.jpg", "capoAntes": "img/capoAntes.jpg", "capoDepois": "img/capoDepois.jpg", "farolReal": "img/farolReal.jpg"};
+</script>
+<script>
+/* ============ CONFIGURAÇÃO: edite aqui ============ */
+const CONFIG = {
+  empresa: "Primitivum Estética Automotiva",
+  whatsapp: "5524992396776",
+  instagram: "https://www.instagram.com/primitivumesteticaautomotiva",
+  google: "https://share.google/3d1N1HQA6rcnCrCiX",
+  endereco: "R. Abel Vicente, 84 - Jardim Brasília II, Resende - RJ, 27515-060",
+  nota: "5,0",
+  totalAvaliacoes: 97,
+  logo: "",   // ex.: "img/logo.png" (vazio = logotipo desenhado)
+  sobre: "Na Primitivum, em Resende, cada veículo é tratado como único. O trabalho é artesanal, etapa por etapa, com a técnica e o produto adequados a cada superfície.",
+  // Horários por dia da semana (0 = domingo): [abre, fecha] em horas
+  horarios: {1:[9,17],2:[9,17],3:[9,17],4:[9,17],5:[9,17],6:[9,13]},
+  // Cole somente avaliações REAIS: {nome:"Maria S.", texto:"..."}
+  depoimentos: [
+    {nome:"MATHYZ XD", texto:"O trabalho do Victor é sensacional, fiz o pacote completo da vitrificação e tive resultados até melhores que esperava, além de todo o pré, durante e pós atendimento com o Victor, recomendo fortemente a Primitivum estética!!!"},
+    {nome:"Paulo H Theodoro", texto:"Excelente serviço de vitrificação! Sou bastante meticuloso com meu carro e posso dizer que o resultado superou minhas expectativas. A pintura ficou com um brilho impressionante e acabamento impecável — várias pessoas já elogiaram o carro depois do serviço. Além da qualidade do trabalho, o atendimento do Victor foi diferenciado: muito atencioso, profissional e transparente durante todo o processo. Recomendo com tranquilidade para quem realmente valoriza cuidado e qualidade no carro."},
+    {nome:"Felipe Bruno Santos", texto:"Serviço impecável na Primitivum! Levei meu carro para um detalhamento e o resultado foi surpreendente. O cuidado com os mínimos detalhes e o acabamento final mostram que a equipe realmente entende de estética automotiva. O carro saiu com aspecto de novo. Recomendo muito para quem busca qualidade e confiança."},
+    {nome:"Leandro Medeiros", texto:"Serviço de excelência! Tremendo zelo e atenção com o veículo. Após o serviço de polimento e vitrificação, meu carro voltou com outro aspecto. Super recomendo."},
+    {nome:"Nicole Andrietti", texto:"Desde o primeiro momento fui muito bem atendida pelo Victor, todas as dúvidas foram sanadas. Ele buscou o carro e trouxe após a limpeza, que foi impecável! Trabalho excelente! […]"},
+    {nome:"Felipe Miranda", texto:"Simplesmente o melhor lugar pra cuidar do seu carro. O cuidado, carinho e vontade com que é feito o serviço é sensacional! Recomendo com certeza."},
+    {nome:"PH Refrigeração", texto:"Você que procura um serviço de qualidade, honesto e detalhista para a limpeza de seu carro, indico a Primitivum Estética Automotiva. Serviço de elevado padrão!!! Estão de parabéns!!!! […]"},
+    {nome:"Cliente no Google", texto:"Excelente serviço! Levei minha moto para lavagem e fiquei muito satisfeito com o resultado. Atendimento de qualidade, capricho nos detalhes e muito cuidado com a moto. Ficou impecável. Recomendo com certeza!"}
+  ],
+  // Links de posts/reels do Instagram, ex.: "https://www.instagram.com/reel/XXXX/"
+  videos: []
+};
+
+/* Para usar fotos próprias, troque o valor por um caminho como "img/polimento.jpg" */
+const FOTOS = {};
+
+/* [nome, categoria, foto, descrição, benefícios] */
+const SERVICOS = [
+ ["Lavagem detalhada","Lavagem","compass34","Limpeza minuciosa de carroceria, rodas, caixas de roda, frestas e vidros.",["Alcança cantos esquecidos","Menor risco de micro riscos"]],
+ ["Lavagem técnica","Lavagem","compassLado","Método e produtos específicos para cada material, com pincéis e luvas apropriados.",["Preserva a pintura","Mantém proteções aplicadas"]],
+ ["Aspiração interna","Interior","p208Interior","Remoção de poeira e resíduos de carpetes, bancos e porta-malas.",["Cabine mais limpa","Conforto no dia a dia"]],
+ ["Higienização interna","Interior","fastbackInterior","Limpeza profunda de tecidos, carpetes, teto, painel e forrações.",["Reduz odores e manchas","Ambiente mais saudável"]],
+ ["Hidratação de bancos de couro","Interior","p208Interior","Limpeza e hidratação para devolver maciez e aparência ao couro.",["Ajuda a evitar ressecamento","Toque e acabamento originais"]],
+ ["Detalhamento interno ao vapor","Interior","yuanCambio","Limpeza minuciosa do interior com finalização ao vapor.",["Ajuda a preservar couros e outros materiais","Atenção a botões e frestas"]],
+ ["Vitrificação interna","Interior","bydInterior","Proteção aplicada em couros e outros materiais da cabine.",["Ajuda na preservação","Manutenção mais fácil"]],
+ ["Manutenção de vitrificação","Lavagem","yuan34","Limpeza específica para carros vitrificados, focada em remover contaminação.",["Restaura o brilho","Mantém a proteção em dia"]],
+ ["Polimento comercial","Pintura","hrv34","Recupera o brilho e disfarça marcas leves da pintura.",["Visual renovado","Ótimo antes de vender"]],
+ ["Polimento técnico","Pintura","bydFrente","Correção de riscos superficiais, hologramas e manchas, com avaliação sob luz.",["Profundidade de cor","Corrige defeitos da pintura"]],
+ ["Espelhamento de pintura","Pintura","accordCeu","Refino final do polimento para elevar o reflexo da carroceria.",["Brilho intenso","Acabamento uniforme"]],
+ ["Vitrificação de pintura","Pintura","bydTraseira","Revestimento cerâmico que cria uma camada protetora sobre a pintura.",["Forte repelência à água","Lavagens mais fáceis"]],
+ ["PPF, película de proteção","Pintura","range34","Película transparente aplicada sobre a pintura para protegê-la no uso diário.",["Ajuda contra riscos leves e pedriscos","Preserva o acabamento original"]],
+ ["Lavagem de motos","Lavagem","motoFrente","Limpeza cuidadosa e detalhada para motocicletas.",["Atenção a cada peça","Acabamento caprichado"]],
+ ["Vitrificação de motos","Pintura","motoTras34","Pacote completo de proteção cerâmica para motocicletas.",["Proteção química e UV","Repelência à água"]],
+ ["Enceramento","Pintura","trackerReflexo","Cera ou selante para realçar o brilho e proteger a superfície.",["Brilho imediato","Proteção temporária"]],
+ ["Descontaminação de pintura","Pintura","hrvFrente","Barra descontaminante para retirar partículas aderidas que a lavagem não remove.",["Superfície lisa","Prepara para polir e proteger"]],
+ ["Remoção de chuva ácida","Vidros e detalhes","fastbackLado","Tratamento das marcas de água e depósitos minerais, após avaliação.",["Mais transparência","Visual sem manchas"]],
+ ["Cristalização de vidros","Vidros e detalhes","rangeFrente","Aplicação repelente que faz a água escorrer com facilidade.",["Melhor visão na chuva","Sujeira adere menos"]],
+ ["Revitalização de plásticos","Vidros e detalhes","havalInterior","Limpeza e renovação de plásticos internos e externos desbotados.",["Cor uniforme","Proteção contra o sol"]],
+ ["Limpeza de motor","Vidros e detalhes","trackerFrente","Limpeza cuidadosa do cofre, com proteção dos componentes sensíveis.",["Facilita ver vazamentos","Aparência bem cuidada"]],
+ ["Revitalização de faróis","Vidros e detalhes","farolReal","Remoção do amarelado e da opacidade das lentes.",["Melhor iluminação","Frente com cara de nova"]]
+];
+
+/* Comparador. Com fotos reais, preencha "antes" e "depois" com caminhos diferentes:
+   {nome:"Pintura", antes:"img/antes.jpg", depois:"img/depois.jpg"} */
+const COMPARACOES = [
+  {nome:"Coluna da porta", antes:"colunaAntes", depois:"colunaDepois"},
+  {nome:"Capô BMW", antes:"bmwAntes", depois:"bmwDepois"},
+  {nome:"Lanterna", antes:"lanternaAntes", depois:"lanternaDepois"},
+  {nome:"Capô Fastback", antes:"capoAntes", depois:"capoDepois"},
+  {nome:"Honda Accord", antes:"antesReal", depois:"depoisReal"}
+];
+
+/* [foto, categoria, legenda, destaque] */
+const GALERIA = [
+ ["accord34","Vitrificação","Honda Accord: vitrificação completa",1],["accordCeu","Polimento e brilho","Honda Accord: o céu refletido na pintura"],["accordFrente","Resultados finais","Honda Accord: frente"],
+ ["moto34","Motos","Honda ADV vitrificada",1],["haval34","Vitrificação","Haval H6 vitrificado",1],["bydFrente","Vitrificação","BYD Seal: polimento e vitrificação",1],
+ ["accordLado","Polimento e brilho","Honda Accord: brilho na lateral"],["accordInterior","Interior","Honda Accord: interior"],["havalInterior","Interior","Haval H6: interior"],["bydInterior","Interior","BYD Seal: interior"],
+ ["havalFrente","Resultados finais","Haval H6: frente"],["bydLateral","Polimento e brilho","BYD Seal: lateral"],["bydTraseira","Pintura","BYD Seal: reflexo na pintura"],["byd34","Resultados finais","BYD Seal pronto para entrega"],
+ ["motoFrente","Motos","Honda ADV: frente"],["motoTras34","Motos","Honda ADV: traseira em ângulo"],["motoTras","Motos","Honda ADV: traseira"],
+ ["range34","Resultados finais","Range Rover Sport: polimento e cristalização",1],["compass34","Vitrificação","Jeep Compass: vitrificação completa",1],["p208","Resultados finais","Peugeot 208: detalhamento",1],
+ ["rangeFrente","Resultados finais","Range Rover Sport: frente"],["rangeLado","Polimento e brilho","Range Rover Sport: lateral"],["compassFrente","Vitrificação","Jeep Compass: frente"],["compassLado","Polimento e brilho","Jeep Compass: lateral"],["compassLuz","Pintura","Inspeção da pintura sob luz"],
+ ["fastback34","Polimento e brilho","Fiat Fastback: polimento e selante"],["fastbackFrente","Resultados finais","Fiat Fastback: frente"],["fastbackLado","Polimento e brilho","Fiat Fastback: lateral"],["fastbackInterior","Interior","Fiat Fastback: interior"],
+ ["p208Frente","Resultados finais","Peugeot 208: frente"],["p208Lado","Pintura","Peugeot 208: brilho na lateral"],["p208Interior","Interior","Peugeot 208: interior e bancos"],
+ ["yuan34","Vitrificação","BYD Yuan Plus: manutenção da vitrificação"],["yuanCambio","Interior","Detalhe do console após detalhamento"],
+ ["hrv34","Resultados finais","Honda HR-V pronto para os novos donos",1],["tracker34","Polimento e brilho","Chevrolet Tracker: brilho intenso",1],
+ ["hrvFrente","Resultados finais","Honda HR-V: frente"],["trackerFrente","Resultados finais","Chevrolet Tracker: frente"],["trackerLado","Polimento e brilho","Chevrolet Tracker: efeito gloss"],["trackerReflexo","Pintura","Chevrolet Tracker: reflexo no capô"],["trackerCeu","Pintura","Chevrolet Tracker: o céu na pintura"],
+ ["colunaDepoisFoto","Pintura","Coluna da porta após correção de verniz"],["bmwDepoisFoto","Pintura","BMW: capô após correção de verniz"],["fastbackZero","Resultados finais","Fiat Fastback 0 km finalizado"],
+ ["vwPreto","Resultados finais","Detalhamento entregue"],["fachada","Resultados finais","Na porta da Primitivum"],["fiatTras","Pintura","Acabamento na traseira"]
+];
+/* ================================================== */
+
+Object.assign(FOTOS, FOTOS_REAIS);
+const $ = (s,c=document)=>c.querySelector(s), $$ = (s,c=document)=>[...c.querySelectorAll(s)];
+document.documentElement.classList.add('js');
+const url = k=>FOTOS[k]||k;
+const zap = t=>`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(t)}`;
+const el = (tag,props={},html)=>{const e=Object.assign(document.createElement(tag),props);if(html!==undefined)e.innerHTML=html;return e};
+
+$$('[data-foto]').forEach(i=>i.src=url(i.dataset.foto,+i.dataset.w||900));
+$$('[data-marca]').forEach(a=>a.innerHTML=CONFIG.logo?`<img src="${CONFIG.logo}" alt="${CONFIG.empresa}" style="height:46px">`:
+ `<span><b>PRIMITIVUM</b><small>ESTÉTICA AUTOMOTIVA</small></span>`);
+$$('[data-zap]').forEach(a=>a.href=zap(a.dataset.zap));
+$$('[data-insta]').forEach(a=>a.href=CONFIG.instagram);
+$$('[data-google]').forEach(a=>a.href=CONFIG.google);
+$$('[data-nota]').forEach(e=>e.textContent=CONFIG.nota);
+$$('[data-total]').forEach(e=>e.textContent=CONFIG.totalAvaliacoes);
+$('#texto-sobre').textContent=CONFIG.sobre;
+$('#anoatual').textContent=new Date().getFullYear();
+$('#mapa').src=`https://www.google.com/maps?q=${encodeURIComponent(CONFIG.endereco)}&output=embed`;
+$('#rota').href=`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(CONFIG.endereco)}`;
+
+function filtros(caixa,nomes,aoEscolher){
+  nomes.forEach((n,i)=>{const b=el('button',{type:'button',textContent:n});b.setAttribute('aria-pressed',!i);
+    b.onclick=()=>{$$('button',caixa).forEach(x=>x.setAttribute('aria-pressed',x===b));aoEscolher(n,i)};caixa.append(b)});
+}
+
+/* serviços */
+SERVICOS.forEach(([nome,cat,foto,desc,ben])=>{
+  const c=el('article',{className:'card'},`<div class="foto"><img loading="lazy" src="${url(foto,720)}" alt="Carro atendido pela Primitivum (${nome})"></div>
+  <div class="card-corpo"><h3>${nome}</h3><p>${desc}</p><ul>${ben.map(b=>`<li>${b}</li>`).join('')}</ul><p class="preco">Consulte o orçamento</p>
+  <a class="btn btn-linha" target="_blank" rel="noopener" href="${zap(`Olá! Gostaria de solicitar um orçamento na ${CONFIG.empresa} para o serviço: *${nome}*.`)}">SOLICITAR ORÇAMENTO</a></div>`);
+  c.dataset.cat=cat;$('#cards').append(c);
+  $('#servico').append(el('option',{textContent:nome}));
+});
+$('#servico').append(el('option',{textContent:'Não sei, quero uma avaliação'}));
+filtros($('#f-serv'),['Todos',...new Set(SERVICOS.map(s=>s[1]))],n=>$$('#cards .card').forEach(c=>c.hidden=n!=='Todos'&&c.dataset.cat!==n));
+
+/* comparador */
+const comp=$('#comp'), range=$('input',comp);
+range.oninput=()=>comp.style.setProperty('--p',range.value+'%');
+function comparar(i){
+  const c=COMPARACOES[i], real=!!c.antes, a=$('.antes img',comp);
+  $('.depois',comp).src=url(c.depois,1400);a.src=url(c.antes||c.depois,1400);
+  a.classList.toggle('sim',!real);$('.sim-veu',comp).hidden=real;
+  $('#aviso-sim').textContent=real?'':'Simulação ilustrativa: o "antes" é um efeito digital sobre a mesma foto.';
+}
+if(COMPARACOES.length>1) filtros($('#f-comp'),COMPARACOES.map(c=>c.nome),(n,i)=>comparar(i));comparar(0);
+
+/* galeria e lightbox */
+const luz=$('#luz');let visiveis=[],atual=0;
+GALERIA.forEach(([foto,cat,leg,g])=>{
+  const b=el('button',{type:'button',className:g?'g':''},`<img loading="lazy" src="${url(foto,g?1100:640)}" alt="${leg}"><span>${leg}</span>`);
+  Object.assign(b.dataset,{cat,foto,leg});b.onclick=()=>{visiveis=$$('#grade button:not([hidden])');mostrar(visiveis.indexOf(b));luz.showModal()};
+  $('#grade').append(b);
+});
+filtros($('#f-gal'),['Todas',...new Set(GALERIA.map(g=>g[1]))],n=>$$('#grade button').forEach(b=>{b.hidden=n!=='Todas'&&b.dataset.cat!==n}));
+function mostrar(i){atual=(i+visiveis.length)%visiveis.length;const d=visiveis[atual].dataset;
+  const img=$('img',luz);img.src=url(d.foto,1600);img.alt=d.leg;$('.leg span',luz).textContent=`${d.leg} (${atual+1} de ${visiveis.length})`}
+$$('[data-passo]',luz).forEach(b=>b.onclick=()=>mostrar(atual+ +b.dataset.passo));
+$('.fechar',luz).onclick=()=>luz.close();
+luz.onclick=e=>{if(e.target===luz)luz.close()};
+luz.onkeydown=e=>{if(e.key==='ArrowLeft')mostrar(atual-1);if(e.key==='ArrowRight')mostrar(atual+1)};
+
+/* depoimentos e vídeos (aparecem quando preenchidos) */
+CONFIG.depoimentos.forEach(d=>{const q=el('blockquote');q.append(el('p',{className:'estrelas',textContent:'★★★★★'}),el('p',{textContent:d.texto}),el('footer',{textContent:d.nome}));$('#depo').append(q)});
+CONFIG.videos.forEach(v=>$('#videos').append(el('iframe',{src:v.replace(/\/?(\?.*)?$/,'/embed'),loading:'lazy',title:'Vídeo do Instagram'})));
+
+/* agendamento */
+const campos=id=>$('#'+id);
+const agoraSP=()=>new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+campos('data').min=iso(agoraSP());
+function horarios(){
+  const s=campos('hora'), v=campos('data').value;
+  const vazio=t=>{s.innerHTML='';s.append(el('option',{value:'',textContent:t}))};
+  if(!v)return vazio('Escolha a data primeiro');
+  const dia=new Date(v+'T12:00').getDay(), h=CONFIG.horarios[dia];
+  if(!h)return vazio('Fechado neste dia');
+  vazio('Escolha um horário');
+  const n=agoraSP(), min=v===iso(n)?n.getHours()*60+n.getMinutes():0;
+  for(let m=h[0]*60;m<=h[1]*60-60;m+=30) if(m>min) s.append(el('option',{textContent:`${String(m/60|0).padStart(2,'0')}:${String(m%60).padStart(2,'0')}`}));
+  if(s.length===1)vazio('Sem horários hoje, escolha outra data');
+}
+campos('data').onchange=horarios;
+
+function erro(id){
+  const v=campos(id).value.trim();
+  if(id==='ano') return v && !(/^\d{4}$/.test(v)&&+v>=1900&&+v<=agoraSP().getFullYear()+1) ? 'Use um ano com 4 dígitos, como 2022.' : '';
+  if(id==='data'){ if(!v)return 'Escolha a data.'; if(v<campos('data').min)return 'Escolha uma data a partir de hoje.';
+    return CONFIG.horarios[new Date(v+'T12:00').getDay()]?'':'Não abrimos neste dia. Escolha outro.'; }
+  if(v.length>=(id==='nome'?3:1)) return '';
+  return {nome:'Informe seu nome completo.',veiculo:'Informe o modelo do veículo.',servico:'Escolha um serviço.',hora:'Escolha um horário.'}[id];
+}
+function validar(id){const m=erro(id),c=campos(id).parentElement;c.classList.toggle('erro',!!m);$('.msg',c).textContent=m;campos(id).setAttribute('aria-invalid',!!m);return !m}
+const IDS=['nome','veiculo','ano','servico','data','hora'];
+IDS.forEach(id=>campos(id).addEventListener('change',()=>validar(id)));
+$('#form').onsubmit=e=>{
+  e.preventDefault();
+  const ruins=IDS.filter(id=>!validar(id));
+  if(ruins.length){campos(ruins[0]).focus();return}
+  const v=id=>campos(id).value.trim();
+  const msg=`Olá! Gostaria de solicitar um agendamento na ${CONFIG.empresa}.
+
+*Meus dados:*
+Nome: ${v('nome')}
+Veículo: ${v('veiculo')}
+Ano: ${v('ano')||'Não informado'}
+
+*Agendamento:*
+Serviço desejado: ${v('servico')}
+Data pretendida: ${v('data').split('-').reverse().join('/')}
+Horário pretendido: ${v('hora')}
+
+Observações: ${v('obs')||'Nenhuma'}
+
+Aguardo o retorno para confirmar o agendamento. Obrigado!`;
+  const link=zap(msg);
+  window.open(link,'_blank','noopener');
+  const r=$('#retorno');r.textContent='Mensagem pronta. Toque em enviar no WhatsApp. ';
+  r.append(el('a',{href:link,target:'_blank',rel:'noopener',textContent:'Não abriu? Clique aqui.',style:'text-decoration:underline'}));
+};
+
+/* aberto agora */
+(()=>{const n=agoraSP(),h=CONFIG.horarios[n.getDay()],t=n.getHours()+n.getMinutes()/60,ok=h&&t>=h[0]&&t<h[1],s=$('#status');
+ s.textContent=ok?'Aberto agora':'Fechado agora';s.style.color=ok?'#6fdc98':'#aeb4be'})();
+
+/* menu */
+const topo=$('#topo'),burger=$('.burger');
+const menu=a=>{topo.classList.toggle('aberto',a);burger.setAttribute('aria-expanded',a);burger.setAttribute('aria-label',a?'Fechar menu':'Abrir menu');document.body.style.overflow=a?'hidden':''};
+burger.onclick=()=>menu(!topo.classList.contains('aberto'));
+$$('.menu a').forEach(a=>a.onclick=()=>menu(false));
+addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
+const rolar=()=>topo.classList.toggle('solido',scrollY>30);addEventListener('scroll',rolar,{passive:true});rolar();
+/* o item extra "Agendar agora" só aparece no menu do celular */
+const extra=$('.menu li:last-child'),mq=matchMedia('(max-width:1100px)'),ajusta=()=>extra.hidden=!mq.matches;mq.onchange=ajusta;ajusta();
+
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){
+  $$('.menu a').forEach(a=>a.classList.toggle('ativo',a.hash==='#'+e.target.id))}}),{rootMargin:'-40% 0px -55% 0px'});
+$$('main section').forEach(s=>obs.observe(s));
+const rev=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visto');rev.unobserve(e.target)}}),{threshold:.08});
+$$('.surge').forEach(s=>rev.observe(s));
+
+/* luz de inspeção no topo */
+const hero=$('.hero');
+hero.addEventListener('pointermove',e=>{const r=$('.hero-luz').getBoundingClientRect();hero.style.setProperty('--x',e.clientX-r.left+'px');hero.style.setProperty('--y',e.clientY-r.top+'px')});
+$$('img').forEach(i=>i.addEventListener('error',()=>i.style.visibility='hidden'));
+</script>
+</body>
+</html>
